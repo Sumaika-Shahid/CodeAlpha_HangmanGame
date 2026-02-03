@@ -10,7 +10,7 @@ The player is given a limited number of attempts.
 The game ends when the player either guesses the complete word or runs out of attempts.
 
 
-## 🛠️ Technologies Used
+ 🛠️ Technologies Used
 - Python
 
 ---
@@ -20,4 +20,14 @@ The game ends when the player either guesses the complete word or runs out of at
 2. Clone the repository or download the ZIP file.
 3. Open the project in any Python IDE (VS Code, PyCharm, etc.) or terminal.
 4. Run the following command:CodeAlpha_HangmanGame.py
+
+---
+
+✨ Features
+- Random word selection
+- User input validation
+- Limited number of attempts
+- Simple and interactive console gameplay
+
+---
    
