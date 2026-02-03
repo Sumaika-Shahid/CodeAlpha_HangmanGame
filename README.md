@@ -1,2 +1,23 @@
 # CodeAlpha_HangmanGame
-A Python-based Hangman game featuring ASCII art and random word selection. Players guess letters to reveal a hidden word. The game tracks incorrect attempts and ends when the word is guessed or attempts are used.
+Hangman Game 🎮
+
+A console-based Hangman game developed using Python as part of the **CodeAlpha Internship Program**.
+
+
+📌 Project Description
+This Hangman game is a word-guessing game where the player tries to guess a hidden word one letter at a time.
+The player is given a limited number of attempts.
+The game ends when the player either guesses the complete word or runs out of attempts.
+
+
+## 🛠️ Technologies Used
+- Python
+
+---
+
+## ▶️ How to Run the Program
+1. Ensure Python is installed on your system.
+2. Clone the repository or download the ZIP file.
+3. Open the project in any Python IDE (VS Code, PyCharm, etc.) or terminal.
+4. Run the following command:CodeAlpha_HangmanGame
+   
