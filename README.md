@@ -19,5 +19,5 @@ The game ends when the player either guesses the complete word or runs out of at
 1. Ensure Python is installed on your system.
 2. Clone the repository or download the ZIP file.
 3. Open the project in any Python IDE (VS Code, PyCharm, etc.) or terminal.
-4. Run the following command:CodeAlpha_HangmanGame
+4. Run the following command:CodeAlpha_HangmanGame.py
    
