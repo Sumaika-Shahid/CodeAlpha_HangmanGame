@@ -31,7 +31,7 @@ The game ends when the player either guesses the complete word or runs out of at
 
 
 
-Task:2 # Basic Rule-Based Chatbot
+# Task:2  Basic Rule-Based Chatbot
 
 # Description
 This is a simple rule-based chatbot built using Python.  
