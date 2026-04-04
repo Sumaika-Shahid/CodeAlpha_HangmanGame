@@ -58,7 +58,7 @@ It responds to basic user inputs like greetings, questions, and exit commands.
 1. hello  
 2. how are you  
 3. what is your name  
-4 thanks  
+4. thanks  
 5. bye
 
 #  Task 3: JPG File Mover
