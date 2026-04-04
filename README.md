@@ -1,7 +1,6 @@
 # CodeAlpha Internship Tasks
 
 # Task 1: CodeAlpha_HangmanGame
-Hangman Game
 
 A console-based Hangman game developed using Python as part of the **CodeAlpha Internship Program**.
 
