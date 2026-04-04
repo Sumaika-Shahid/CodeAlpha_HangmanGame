@@ -1,4 +1,4 @@
-#CodeAlpha Internship Tasks
+# CodeAlpha Internship Tasks
 
 # Task 1: CodeAlpha_HangmanGame
 Hangman Game
@@ -38,16 +38,16 @@ This is a simple rule-based chatbot built using Python.
 It responds to basic user inputs like greetings, questions, and exit commands.
 
 # Features
-- Responds to greetings (hi, hello)
-- Answers simple questions
-- Uses loop for continuous conversation
-- Ends chat when user types 'bye'
+1. Responds to greetings (hi, hello)
+2. Answers simple questions
+3.  Uses loop for continuous conversation
+4.  Ends chat when user types 'bye'
 
 # Concepts Used
-- Functions
-- if-elif-else
-- Loops
-- Input / Output
+1.  Functions
+2. if-elif-else
+3.  Loops
+4. Input / Output
 
 # How to Run
 1. Open Python
@@ -55,11 +55,11 @@ It responds to basic user inputs like greetings, questions, and exit commands.
 3. Start chatting 
 
 # Example Inputs
-hello  
-how are you  
-what is your name  
-thanks  
-bye
+1. hello  
+2. how are you  
+3. what is your name  
+4 thanks  
+5. bye
 
 #  Task 3: JPG File Mover
 
@@ -79,27 +79,27 @@ Python
 
 # How to Run the Program
 
-1.Ensure Python is installed on your system.
-2.Copy or download the script file.
-3.Open the project in any Python IDE (VS Code, PyCharm, etc.) or terminal.
-4.Update the folder paths in the script.
-5.Run the following command:
+1. Ensure Python is installed on your system.
+2. Copy or download the script file.
+3. Open the project in any Python IDE (VS Code, PyCharm, etc.) or terminal.
+4. Update the folder paths in the script.
+5. Run the following command:
 
 CodeAlpha_Task3
 
 # Features
 
 1. Automatically moves ".jpg" files
-2.Creates destination folder if it does not exist
-3.Case-insensitive file detection (".jpg", ".JPG")
-4.Displays moved files in console
-5.Shows total count of moved files
+2. Creates destination folder if it does not exist
+3. Case-insensitive file detection (".jpg", ".JPG")
+4. Displays moved files in console
+5. Shows total count of moved files
 
 
 
 #  Notes
 
-1.Only ".jpg" files are processed
+1. Only ".jpg" files are processed
 2. Ensure correct folder paths before running
 3. Existing files with same name may be overwritten
 
